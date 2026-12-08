@@ -1,0 +1,82 @@
+/* ===========================================================
+   style.css — controls how index.html LOOKS.
+   Pattern for every rule:
+
+     selector {            <- WHICH elements to style
+       property: value;    <- WHAT to change, and to WHAT
+     }
+
+   Anything between slash-star and star-slash is a comment:
+   notes for humans that the browser ignores.
+   =========================================================== */
+
+/* "body" = the whole visible page */
+body {
+  font-family: -apple-system, Helvetica, Arial, sans-serif; /* the font; falls back left to right */
+  background-color: #F6E3FF;  /* page background. #8027F5 is a colour code (warm off-white) */
+  color: #222222;             /* text colour (near-black) */
+  max-width: 680px;           /* stop lines getting too wide to read comfortably */
+  margin: 0 auto;             /* 0 space top/bottom, "auto" left/right = centred */
+  padding: 40px 20px;         /* breathing room inside the page edges */
+  line-height: 1.6;           /* space between lines of text */
+}
+
+/* the top section */
+header {
+  border-bottom: 2px solid #222222; /* a line under the header: thickness, style, colour */
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+/* the big main heading */
+h1 {
+  font-size: 2.5rem;  /* rem = relative to the default text size. 2.5rem = 2.5x normal */
+  margin: 0 0 10px 0; /* top, right, bottom, left */
+}
+
+/* section headings */
+h2 {
+  color: #c2410c;     /* burnt orange — try changing this! */
+  font-size: 1.4rem;
+}
+
+/* links */
+a {
+  color: #c2410c;
+  font-weight: bold;
+}
+
+/* ":hover" = only while the mouse is over the link */
+a:hover {
+  text-decoration: none; /* remove the underline on hover */
+}
+
+/* the bottom section */
+footer {
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #777777;     /* grey, so it's less prominent */
+}
+
+/* ===========================================================
+   Added for the multi-page site
+   =========================================================== */
+
+/* the navigation bar at the top of every page */
+nav {
+  margin-bottom: 30px;
+}
+
+/* "nav a" = only links INSIDE the nav (not links elsewhere on the page) */
+nav a {
+  margin-right: 20px;     /* space between the links */
+  text-decoration: none;  /* no underline */
+}
+
+/* ".project" (with a dot) = any element with class="project" */
+.project {
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 10px;    /* rounded corners */
+  margin-bottom: 15px;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- ^ Tells the browser: "this is a modern HTML page". Always the first line. -->
+
+<html lang="en">
+<!-- Everything on the page lives inside <html> ... </html>.
+     lang="en" says the page is in English (helps screen readers and Google). -->
+
+  <head>
+    <!-- The <head> is invisible "settings" for the page. Nothing here shows on screen. -->
+    <meta charset="UTF-8">
+    <!-- Lets the page show any character: £, é, emojis, etc. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the page fit properly on phones. -->
+
+    <title>Liam | Personal Site</title>
+    <!-- The text shown on the browser tab. -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Connects this page to style.css, the file that controls colours, fonts and layout. -->
+  </head>
+
+  <body>
+    <!-- The <body> is everything you actually SEE on the page. -->
+
+    <nav>
+      <!-- <nav> = the navigation bar: links to the other pages of your site. -->
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <!-- href="projects.html" means "go to the projects.html file in this same folder". -->
+    </nav>
+
+    <header>
+      <!-- <header> = the top section of the page. -->
+      <h1>Hi, I'm Liam 👋</h1>
+      <!-- <h1> = the biggest, most important heading. Use one per page. -->
+      <p>Future founder. Currently learning to build websites from scratch.</p>
+      <!-- <p> = a paragraph of normal text. -->
+    </header>
+
+    <main>
+      <!-- <main> = the main content of the page. -->
+
+      <section>
+        <!-- <section> = a group of related content, like a chapter. -->
+        <h2>About me</h2>
+        <!-- <h2> = a smaller heading, one level below <h1>. -->
+        <p>
+          I'm teaching myself web development so I can turn ideas into real
+          businesses. This is the very first website I've built.
+        </p>
+      </section>
+
+      <section>
+        <h2>What I'm learning</h2>
+        <ul>
+          <!-- <ul> = an "unordered list" (bullet points). Each <li> is one bullet. -->
+          <li>HTML: the structure of a page</li>
+          <li>CSS: how a page looks</li>
+          <li>JavaScript: making pages interactive</li>
+          <li>Backends, databases and APIs (coming soon)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Get in touch</h2>
+        <p>
+          <a href="mailto:hello@example.com">Email me</a>
+          <!-- <a> = a link. href is WHERE it goes. "mailto:" opens an email app. -->
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <!-- <footer> = the bottom section of the page. -->
+      <p>Built by me, 2026.</p>
+    </footer>
+
+  </body>
+</html>

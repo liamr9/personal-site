@@ -75,8 +75,20 @@ nav a {
 
 /* ".project" (with a dot) = any element with class="project" */
 .project {
-  background-color: white;
+  background-color: #C4F8FF;  /* CHANGED: baby blue box (was white) */
+  color: #0a0a0a;             /* NEW: black text inside the box */
   padding: 15px 20px;
   border-radius: 10px;    /* rounded corners */
   margin-bottom: 15px;
+}
+
+/* NEW: ".project h2" (with a space) = only h2 headings INSIDE a project box.
+   Without this, they'd stay baby blue on a baby blue box = invisible. */
+.project h2 {
+  color: #0a0a0a;
+}
+
+/* NEW: links INSIDE a project box, black for the same reason. */
+.project a {
+  color: #0a0a0a;
 }

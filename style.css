@@ -13,8 +13,8 @@
 /* "body" = the whole visible page */
 body {
   font-family: -apple-system, Helvetica, Arial, sans-serif; /* the font; falls back left to right */
-  background-color: #F6E3FF;  /* page background. #8027F5 is a colour code (warm off-white) */
-  color: #222222;             /* text colour (near-black) */
+  background-color: #0a0a0a;  /* page background. #0a0a0a is a colour code (black) */
+  color: #ffffff;             /* text colour (white) */
   max-width: 680px;           /* stop lines getting too wide to read comfortably */
   margin: 0 auto;             /* 0 space top/bottom, "auto" left/right = centred */
   padding: 40px 20px;         /* breathing room inside the page edges */
@@ -23,7 +23,7 @@ body {
 
 /* the top section */
 header {
-  border-bottom: 2px solid #222222; /* a line under the header: thickness, style, colour */
+  border-bottom: 2px solid #ffffff; /* a line under the header: thickness, style, colour */
   padding-bottom: 20px;
   margin-bottom: 30px;
 }
@@ -36,13 +36,13 @@ h1 {
 
 /* section headings */
 h2 {
-  color: #c2410c;     /* burnt orange — try changing this! */
+  color: #C4F8FF;     /* burnt orange — try changing this! */
   font-size: 1.4rem;
 }
 
 /* links */
 a {
-  color: #c2410c;
+  color: #C4F8FF;
   font-weight: bold;
 }
 
